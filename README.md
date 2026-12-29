@@ -43,7 +43,7 @@ The cases were written alongside the rules, so these numbers are in-sample and o
 You need Python 3.12 and, for the web frontend, Node 20.
 
 ```bash
-git clone https://github.com/meghana1186/Remote-Healthcare-Platform.git
+git clone https://github.com/MeghanaK11/Remote-Healthcare-Platform.git
 cd Remote-Healthcare-Platform
 python -m venv .venv
 .venv\Scripts\activate          # Windows; on macOS or Linux: source .venv/bin/activate
