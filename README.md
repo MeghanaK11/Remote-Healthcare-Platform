@@ -4,6 +4,10 @@ A telehealth triage prototype for rural and underserved communities in India. A 
 
 This is a prototype built on synthetic data. It is not a medical device and must not be used for real patients.
 
+![Triage page flagging a Hindi message as an emergency](assets/images/triage-emergency.png)
+
+The message says "Father has severe chest pain and can't breathe" in Hindi. The rules flag it and the app stops at the emergency number, with no LLM call.
+
 ## How triage works
 
 ```
